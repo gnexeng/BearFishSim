@@ -1,0 +1,34 @@
+Rules:
+Predator-Prey simulation where Bear eats Fish.
+Life-forms: Bears and Fish will be located at random location on a grid
+
+Each life-form will "live" for one time-unit (or turn) (turns are allocated at random)
+
+During this unit of time, all other life-forms are in "suspended animation"
+
+A single life-form will be selected at random to take turn at "living". Each life-form taking a turn must
+evaluate its surroundings
+
+Fish:
+breed (after twelve alive states) -> spawns into a random adjacent location
+move (always happens) -> randomly adjacent empty location
+die (overcrowding) -> happens if two or more fish are adjacent
+
+Bear:
+breed (after eight alive states) -> spawns into random adjacent location
+move
+eat (if any fish are in adjacent location) -> randomly pick a fish and eat it (we could throw a die and decide if
+eating was successful)
+die (starvation) -> starvation happens if no adjacent fish are found after eight alive states
+
+World:
+The orchestrator of the simulation.
+Simply a screen object that tell the life-forms to take turns
+Also controls the grid... to keep track of existing life-forms
+
+
+
+
+
+
+
