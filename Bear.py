@@ -4,6 +4,7 @@ from Fish import Fish
 
 
 class Bear(LifeForm):
+    # This is a comment
     def __init__(self):
         super().__init__()
         self.l_turtle.shape('Bear.gif')  # must also register the image with the screen object
